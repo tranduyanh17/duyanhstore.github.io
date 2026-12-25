@@ -1,0 +1,42 @@
+[
+  {
+    "id": "aurora",
+    "name": "Aurora Store",
+    "packageName": "com.aurora.store",
+    "category": "Cửa hàng",
+    "channels": {
+      "stable": {
+        "version": "Stable",
+        "source": "fdroid",
+        "apkUrl": "https://f-droid.org/F-Droid.apk",
+        "fallbackUrl": "https://f-droid.org/packages/com.aurora.store/"
+      },
+      "beta": {
+        "version": "Nightly / Beta",
+        "source": "aurora",
+        "apkUrl": "",
+        "fallbackUrl": "https://f-droid.org/packages/com.aurora.store/"
+      }
+    }
+  },
+  {
+    "id": "newpipe",
+    "name": "NewPipe",
+    "packageName": "org.schabi.newpipe",
+    "category": "Giải trí",
+    "channels": {
+      "stable": {
+        "version": "Release",
+        "source": "github",
+        "apkUrl": "",
+        "fallbackUrl": "https://github.com/TeamNewPipe/NewPipe/releases"
+      },
+      "beta": {
+        "version": "Pre-release / Beta",
+        "source": "github",
+        "apkUrl": "",
+        "fallbackUrl": "https://github.com/TeamNewPipe/NewPipe/releases"
+      }
+    }
+  }
+]
